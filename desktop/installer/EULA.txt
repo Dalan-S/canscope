@@ -1,0 +1,9 @@
+CANscope End-User License Agreement  (TEMPLATE — have it reviewed before you sell; this is not legal advice)
+
+1. License. Subject to this agreement, [Your Name or Company] ("Licensor") grants you a non-exclusive, non-transferable license to install and use CANscope. A free trial may be used for evaluation for 14 days. A paid license may be used on the number of computers stated in your license key.
+2. Restrictions. You may not sell, rent, sublicense, share license keys, reverse engineer, or remove license checks from the software, except where the law expressly allows it.
+3. Your data. CANscope processes log files locally on your computer. Licensor does not receive your data.
+4. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. CANscope is an analysis aid; it is not certified for safety-critical, diagnostic or legal decisions. You are responsible for verifying results.
+5. Limitation of liability. To the maximum extent permitted by law, Licensor is not liable for any indirect, incidental or consequential damages, and total liability is limited to the amount you paid for the license.
+6. Termination. This license ends automatically if you break these terms.
+7. Governing law. [Province/State, Country].
