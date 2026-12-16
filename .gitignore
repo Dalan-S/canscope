@@ -1,0 +1,9 @@
+node_modules/
+dist/
+installer/Output/
+*.exe
+keys/
+private.pem
+issued.csv
+.env
+__pycache__/
