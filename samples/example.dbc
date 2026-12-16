@@ -1,0 +1,38 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: ECU TCU
+
+BO_ 256 Engine: 8 ECU
+ SG_ RPM : 0|16@1+ (0.25,0) [0|16000] "rpm" TCU
+ SG_ Coolant : 16|8@1+ (1,-40) [-40|215] "degC" TCU
+ SG_ Throttle : 24|10@1+ (0.1,0) [0|100] "%" TCU
+
+BO_ 512 Vehicle: 8 TCU
+ SG_ Speed : 7|16@0+ (0.01,0) [0|300] "km/h" ECU
+ SG_ Gear : 23|4@0+ (1,0) [0|15] "" ECU
+ SG_ Accel : 39|16@0- (0.001,0) [-32|32] "m/s2" ECU
+
+BO_ 2364539904 EEC1: 8 ECU
+ SG_ EngSpeed : 24|16@1+ (0.125,0) [0|8031] "rpm" Vector__XXX
+
+BO_ 768 MuxMsg: 8 ECU
+ SG_ Page M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Temp1 m0 : 8|16@1- (0.1,0) [-100|100] "degC" Vector__XXX
+ SG_ Volt m1 : 8|16@1+ (0.001,0) [0|60] "V" Vector__XXX
+
+BO_ 1024 FloatMsg: 8 ECU
+ SG_ F32 : 0|32@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 291 FdMsg: 64 ECU
+ SG_ Counter : 504|8@1+ (1,0) [0|255] "" Vector__XXX
+
+CM_ SG_ 256 RPM "Engine speed,
+multi-line comment";
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_ "GenMsgCycleTime" BO_ 256 10;
+VAL_ 512 Gear 0 "P" 1 "R" 2 "N" 3 "D1" 4 "D2" 5 "D3" ;
+SIG_VALTYPE_ 1024 F32 : 1;
