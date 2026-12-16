@@ -1,0 +1,23 @@
+{
+  "name": "canscope",
+  "productName": "CANscope",
+  "version": "1.0.0",
+  "description": "CAN and CAN FD log analyzer",
+  "author": "Your Name or Company",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "node tools/package.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "rcedit": "^4.0.1"
+  },
+  "build": {
+    "copyright": "Copyright \u00a9 2026 Your Name or Company"
+  },
+  "dependencies": {
+    "koffi": "^2.9.0",
+    "serialport": "^12.0.0"
+  }
+}
