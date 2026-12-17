@@ -35,7 +35,7 @@ The sample files are synthetic and contain no real vehicle or customer data.
 
 ## Status
 
-Log analysis and the virtual bus are tested. The PCAN, Kvaser and Vector drivers are written against each vendor's documented API and tested with simulated DLLs, but haven't been validated on real hardware yet.
+Log analysis and the virtual bus are tested. The Kvaser and Vector drivers are written against each vendor's documented API and tested with simulated DLLs, but haven't been validated on real hardware yet. PCAN has been validated against real hardware.
 
 ## Licence
 
